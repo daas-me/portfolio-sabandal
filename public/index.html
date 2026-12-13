@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dwight Angelo Sabandal — UI/UX Designer &amp; Front-End Developer</title>
+    <meta
+      name="description"
+      content="Selected design and front-end work by Dwight Angelo Sabandal in Cebu, Philippines. Explore interactive case studies in learning, travel, navigation and event hosting."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Dwight Angelo Sabandal",
+        "jobTitle": "UI/UX Designer and Front-End Developer",
+        "homeLocation": { "@type": "Place", "name": "Cebu City, Philippines" },
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Cebu Institute of Technology – University"
+        },
+        "knowsAbout": [
+          "User interface design",
+          "UX research",
+          "Responsive web design",
+          "Figma",
+          "React",
+          "TypeScript",
+          "Scrum",
+          "Cloud computing"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/dwight-angelo-sabandal-b2463b247",
+          "https://github.com/daas-me"
+        ]
+      }
+    </script>
+    <meta name="theme-color" content="#04050b" />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="cases.css" />
+    <link rel="stylesheet" href="sprints.css" />
+    <script defer src="media.js"></script>
+    <script defer src="sprints.js"></script>
+    <script defer src="projects.js"></script>
+    <script defer src="cases.js"></script>
+    <script defer src="optic.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body id="top">
+    <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="ne" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7" /></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5" /></symbol>
+      <symbol id="tiles" viewBox="0 0 24 24">
+        <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+      </symbol>
+      <symbol id="rows" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18" /></symbol>
+      <symbol id="right" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8" /></symbol>
+      <symbol id="copy" viewBox="0 0 24 24">
+        <rect x="9" y="9" width="12" height="12" rx="2" />
+        <path d="M15 6V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h2" />
+      </symbol>
+      <symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" /></symbol>
+    </svg>
+    <a href="#main" class="skip">Skip to content</a>
+
+    <header class="header">
+      <div class="bar">
+        <a class="logo" href="#top" aria-label="Dwight Sabandal, home"
+          ><img src="icon.svg" alt="" width="68" height="38"
+        /></a>
+        <nav id="menu" aria-label="Main navigation">
+          <a href="#top" class="current">Home</a><a href="#work">Work</a><a href="#about">About</a
+          ><a href="#experience">Experience</a>
+        </nav>
+        <a href="#contact" class="button talk glass"
+          >Let’s talk <svg><use href="#ne" /></svg
+        ></a>
+        <button class="hamburger" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">
+          <i></i><i></i>
+        </button>
+      </div>
+      <div class="readline"></div>
+    </header>
+    <main id="main">
+      <div id="home">
+        <section class="hero" aria-label="Introduction">
+          <div class="optics"><canvas aria-hidden="true" id="optic"></canvas></div>
+          <div class="intro">
+            <a class="headshot" href="#about" aria-label="More about Dwight Angelo Sabandal"
+              ><img
+                src="a/dwight.webp"
+                alt="Dwight Angelo Sabandal"
+                fetchpriority="high"
+                width="820"
+                height="820"
+            /></a>
+            <p class="status"><i></i>Available for work &amp; internships</p>
+            <h1>Dwight <span>Sabandal</span></h1>
+            <p class="role">UI/UX Designer <span>&amp;</span> Front-End Developer</p>
+            <div class="buttons">
+              <a class="button solid" href="#work"
+                >Explore work <svg><use href="#down" /></svg
+              ></a>
+              <a class="button glass resume" href="Dwight_Angelo_Sabandal_Resume.pdf" download
+                >Résumé <svg><use href="#download" /></svg
+              ></a>
+              <a
+                class="button glass profile-link"
+                href="https://www.linkedin.com/in/dwight-angelo-sabandal-b2463b247"
+                target="_blank"
+                rel="me noopener"
+                aria-label="Dwight on LinkedIn"
+              >
+                <span class="network-mark" aria-hidden="true"></span><span>LinkedIn</span>
+              </a>
+              <a
+                class="button glass profile-link"
+                href="https://github.com/daas-me"
+                target="_blank"
+                rel="me noopener"
+                aria-label="Dwight on GitHub"
+              >
+                <svg class="github-mark" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 .7a11.6 11.6 0 0 0-3.67 22.61c.58.11.79-.25.79-.56v-2.16c-3.24.7-3.92-1.37-3.92-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.06-.73.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.75 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.83 0c2.22-1.5 3.2-1.19 3.2-1.19.63 1.6.23 2.78.11 3.08.75.81 1.2 1.85 1.2 3.12 0 4.47-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.16v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+          <div class="hero-foot">
+            <span class="location"
+              ><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <ellipse cx="12" cy="12" rx="4" ry="9" />
+                <path d="M3 12h18" />
+              </svg>
+              Cebu, PH <span id="clock"></span
+            ></span>
+            <a class="scroll-cue" href="#work" aria-label="Scroll to projects"><span></span></a>
+            <button class="pause" aria-label="Pause animation" title="Pause animation">
+              <svg viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" /></svg>
+            </button>
+          </div>
+        </section>
+        <section id="work" aria-labelledby="work-title">
+          <div class="wrap work-title">
+            <div>
+              <p class="micro">Portfolio / 01 — 10</p>
+              <h2 id="work-title">Selected work</h2>
+            </div>
+            <div class="switch glass" role="group" aria-label="Project layout">
+              <button aria-pressed="true" data-layout="grid">
+                <svg><use href="#tiles" /></svg>Showcase
+              </button>
+              <button aria-pressed="false" data-layout="list">
+                <svg><use href="#rows" /></svg>Index
+              </button>
+            </div>
+          </div>
+          <div class="projects" id="gallery"></div>
+          <noscript
+            >Enable JavaScript to explore the interactive projects or
+            <a href="https://github.com/daas-me">view my GitHub</a>.</noscript
+          >
+        </section>
+        <section class="wrap section bio" id="about">
+          <div class="photo-column">
+            <div class="snapshot">
+              <img src="a/dwight.webp" alt="Dwight Angelo Sabandal" width="820" height="820" />
+              <div class="nameplate glass">
+                <strong>Dwight Angelo Sabandal</strong><span>Cebu City, Philippines</span>
+              </div>
+            </div>
+            <div class="credentials">
+              <h3>AWS Academy training badges</h3>
+              <div>
+                <a
+                  href="https://www.credly.com/badges/4b953fd1-9e88-4a3e-94c6-c9acc7e10d53/public_url"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="a/aws0.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    alt=""
+                  />Cloud<br />Architecting <svg><use href="#ne" /></svg
+                  ><time datetime="2026-12">Dec 2026</time></a
+                >
+                <a
+                  href="https://www.credly.com/badges/23b339af-664f-4307-893f-43b3b412cbb6/public_url"
+                  target="_blank"
+                  rel="noopener"
+                  ><img src="a/aws2.webp" width="160" height="160" loading="lazy" alt="" />Generative AI<br />Foundations
+                  <svg><use href="#ne" /></svg><time datetime="2026-11">Nov 2026</time></a
+                >
+                <a
+                  href="https://www.credly.com/badges/1d2f0a33-4b8b-4a24-8a56-9d56e2b288e5/public_url"
+                  target="_blank"
+                  rel="noopener"
+                  ><img
+                    src="a/aws1.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    alt=""
+                  />Cloud<br />Foundations <svg><use href="#ne" /></svg
+                  ><time datetime="2026-10">Oct 2026</time></a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="bio-copy">
+            <p class="micro">About me</p>
+            <h2>From Figma to front end.</h2>
+            <p class="lead">
+              I’m Dwight Angelo Sabandal, an IT student in Cebu City. I’m looking for jobs and internships in
+              UI/UX design and front-end development.
+            </p>
+            <p>
+              For a student looking for room 301, showing a pin helps only if it points to the right building.
+              I like taking questions like that from a user survey to a prototype, then building the
+              interaction and watching someone try it.
+            </p>
+            <p>
+              I presented our team’s <a class="award-link" href="#project/readlr">Readlr study</a> at ICONRES
+              2026, where we received the award for Best AI-Assisted EdTech Innovation in Foundational
+              Literacy.
+            </p>
+            <div class="profile-links">
+              <a
+                class="inline-link"
+                href="https://www.linkedin.com/in/dwight-angelo-sabandal-b2463b247"
+                target="_blank"
+                rel="me noopener"
+                >LinkedIn profile <svg><use href="#ne" /></svg
+              ></a>
+              <a class="inline-link" href="https://github.com/daas-me" target="_blank" rel="me noopener"
+                >GitHub <svg><use href="#ne" /></svg
+              ></a>
+              <a class="inline-link" href="Dwight_Angelo_Sabandal_Resume.pdf" target="_blank" rel="noopener"
+                >View résumé <svg><use href="#ne" /></svg
+              ></a>
+            </div>
+            <div class="skills">
+              <details open>
+                <summary>Design &amp; research</summary>
+                <p>
+                  I use interviews, surveys and usability tests to design user flows, wireframes and
+                  interactive prototypes in Figma. My visual work includes branding, graphic design, print
+                  layouts and video editing.
+                </p>
+                <div class="proof-links">
+                  <a href="#project/navu">NavU research</a><a href="#project/lexicon">Lexicon branding</a>
+                </div>
+              </details>
+              <details>
+                <summary>Front-end &amp; development</summary>
+                <p>
+                  I build responsive interfaces with HTML, CSS, JavaScript, TypeScript, React and Tailwind
+                  CSS. I’ve worked with Kotlin on Android and connected interfaces to APIs using Java, Spring
+                  Boot, Node.js, Express, Python, Django and Supabase.
+                </p>
+                <div class="proof-links">
+                  <a href="#project/yonder">Yonder web app</a><a href="#project/hangout">HangOut on Android</a
+                  ><a href="#project/harborhop">HarborHop API</a>
+                </div>
+              </details>
+              <details>
+                <summary>Cloud, AI &amp; security</summary>
+                <p>
+                  My AWS Academy training covered cloud architecture, infrastructure, networking, pricing and
+                  generative AI. I’ve also studied prompt engineering, responsible AI, natural language
+                  processing, cybersecurity fundamentals and ServiceNow development.
+                </p>
+                <div class="proof-links">
+                  <a href="#project/routago">RoutaGo chatbot</a
+                  ><a href="#project/readlr">Readlr speech recognition</a>
+                </div>
+              </details>
+              <details>
+                <summary>Project management &amp; communication</summary>
+                <p>
+                  As Scrum Master, I tracked blockers and coordinated reviews across five sprints. My
+                  customer-facing work taught me to ask about constraints, explain options and follow up. I
+                  use Git, GitHub, Jira, Microsoft Teams, Google Workspace, Microsoft Office and CRM tools.
+                </p>
+                <div class="proof-links">
+                  <a href="#project/sharehub">ShareHub sprint reviews</a
+                  ><a href="#experience">Work experience</a>
+                </div>
+              </details>
+              <details class="credential-list">
+                <summary>More credentials &amp; events</summary>
+                <h3>Credentials &amp; courses</h3>
+                <ul class="training">
+                  <li>
+                    <a
+                      href="https://www.credly.com/badges/6821e1d7-9e78-42ba-8ad9-dc605d41c779"
+                      target="_blank"
+                      rel="noopener"
+                      >Cybersecurity Fundamentals · IBM <svg><use href="#ne" /></svg></a
+                    ><time datetime="2026-10">Oct 2026</time>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.credly.com/badges/9a8b9fc5-fcd5-409d-b06c-477e7bf927a6"
+                      target="_blank"
+                      rel="noopener"
+                      >Artificial Intelligence Fundamentals · IBM <svg><use href="#ne" /></svg></a
+                    ><time datetime="2026-08">Aug 2026</time>
+                  </li>
+                  <li><span>Data Visualization · Kaggle</span><time datetime="2025-12">Dec 2025</time></li>
+                  <li>
+                    <span>AI Ready ASEAN · ASEAN Foundation</span><time datetime="2025-11">Nov 2025</time>
+                  </li>
+                  <li>
+                    <span>Java Object-Oriented Programming Certification Exam · CodeChum</span
+                    ><time datetime="2025-05">May 2025</time>
+                  </li>
+                  <li>
+                    <span>Introduction to Java · Sololearn</span><time datetime="2025-05">May 2025</time>
+                  </li>
+                  <li>
+                    <span>Graphic Design Essentials · Canva</span><time datetime="2024-09">Sep 2024</time>
+                  </li>
+                  <li><span>HTML · Sololearn</span><time datetime="2021-10">Oct 2021</time></li>
+                </ul>
+                <h3>Conference participation</h3>
+                <ul class="training">
+                  <li>
+                    <span>Cebu ICT Student Congress · PSiTE Region 7</span
+                    ><time datetime="2026-04">Apr 2026</time>
+                  </li>
+                  <li>
+                    <span>ICT Student Congress · PSiTE Region 7</span><time datetime="2025-05">May 2025</time>
+                  </li>
+                </ul>
+                <h3>Past certification</h3>
+                <ul class="training">
+                  <li>
+                    <span>Digital Marketing · HubSpot Academy <em>Expired May 2026</em></span
+                    ><time datetime="2025-04">Apr 2025</time>
+                  </li>
+                </ul>
+              </details>
+            </div>
+          </div>
+        </section>
+        <section class="wrap section experience" id="experience">
+          <div class="section-title">
+            <h2>Experience</h2>
+            <a class="inline-link" href="Dwight_Angelo_Sabandal_Resume.pdf" target="_blank" rel="noopener"
+              >View résumé <svg><use href="#ne" /></svg
+            ></a>
+          </div>
+          <div class="jobs">
+            <details>
+              <summary>
+                <span
+                  >Office Staff · Working Scholar<small
+                    >Cebu Institute of Technology – University</small
+                  ></span
+                ><span class="job-date">Aug 2023 – Present</span>
+              </summary>
+              <ul class="responsibilities" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 3h8l5 5v13H5V3h1m8 0v6h5M9 14l2 2 4-4" /></svg
+                  ><span>Review incoming documents and route them to the right university office.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M7 3H4a1 1 0 0 0-1 1c0 9 8 17 17 17a1 1 0 0 0 1-1v-4l-5-2-2 2a15 15 0 0 1-6-6l2-2-2-5H7Z"
+                    /></svg
+                  ><span>Answer calls and help students and staff with office inquiries.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 6h18v15H3zM7 3v5m10-5v5M3 11h18m-13 5 3 2 5-5" /></svg
+                  ><span>Help the Senior Vice President for Academic Affairs coordinate events.</span>
+                </li>
+              </ul>
+            </details>
+            <details>
+              <summary>
+                <span
+                  >Travel Sales Representative<small
+                    >Dyninno Group · Contract · Cebu City, on-site</small
+                  ></span
+                ><span class="job-date">Jul – Oct 2025</span>
+              </summary>
+              <ul class="responsibilities" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 13l7-3V5a2 2 0 0 1 4 0v5l7 3v3l-7-2v4l2 2v1l-4-1-4 1v-1l2-2v-4l-7 2z" /></svg
+                  ><span>Compared flights against each traveler’s budget, schedule and preferences.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM15 6v2m0 3v2m0 3v2" /></svg
+                  ><span>Guided travelers through reservations and resolved booking concerns.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 4h16v13H9l-5 4V4Zm4 6 3 3 5-5" /></svg
+                  ><span>Followed up on open inquiries to help travelers confirm their bookings.</span>
+                </li>
+              </ul>
+            </details>
+            <details>
+              <summary>
+                <span>Lead Generation Assistant<small>Dreamer’s Point · Full-time · Oslob, Cebu</small></span
+                ><span class="job-date">Nov 2022 – Jun 2023</span>
+              </summary>
+              <ul class="responsibilities" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M13 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM2 21v-1a7 6 0 0 1 14 0v1M16 5a4 4 0 0 1 0 7m2 3c3 1 4 3 4 6"
+                    /></svg
+                  ><span>Earned a promotion and coordinated the specialists’ daily assignments.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 5h7v6H3zM14 13h7v6h-7zM10 8h7v2m-3 6H7v-2" /></svg
+                  ><span>Verified leads and assigned qualified prospects to sales agents in the CRM.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 4v16h17M8 15l4-5 3 2 6-7M16 5h5v5" /></svg
+                  ><span>Reviewed sales logs to decide which leads to keep, reassign or archive.</span>
+                </li>
+              </ul>
+            </details>
+            <details>
+              <summary>
+                <span
+                  >Lead Generation Specialist<small
+                    >Dreamer’s Point · Full-time · Poblacion, Oslob</small
+                  ></span
+                ><span class="job-date">Oct – Nov 2022</span>
+              </summary>
+              <ul class="responsibilities" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6" /></svg
+                  ><span>Researched potential customers for upcoming sales campaigns.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M9 5H5v16h14V5h-4M9 3h6v4H9zm0 9h6m-6 4h4" /></svg
+                  ><span>Conducted market surveys to identify new sales opportunities.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0Zm0 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"
+                    /></svg
+                  ><span>Updated lead records and shared findings with sales representatives.</span>
+                </li>
+              </ul>
+            </details>
+            <details>
+              <summary>
+                <span>Merchandise Checker<small>Gaisano Grand Mall · Contract · Oslob, Cebu</small></span
+                ><span class="job-date">Jan – Jul 2022</span>
+              </summary>
+              <ul class="responsibilities" role="list">
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5" /></svg
+                  ><span
+                    >Inspected deliveries for damage and checked quantities against delivery records.</span
+                  >
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 5v14M7 5v10m3-10v14m4-14v10m3-10v14m4-14v10" /></svg
+                  ><span>Applied and verified barcodes so staff could identify merchandise accurately.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 7h17l-4-4m5 14H4l4 4M4 7v4m16 6v-4" /></svg
+                  ><span>Tracked stock movements in the inventory system and reported discrepancies.</span>
+                </li>
+              </ul>
+            </details>
+          </div>
+          <div class="education">
+            <div>
+              <h3>Education</h3>
+            </div>
+            <dl>
+              <div>
+                <dt>BS Information Technology<small>Cebu Institute of Technology – University</small></dt>
+                <dd>Aug 2023 – Present</dd>
+              </div>
+              <div>
+                <dt>
+                  Senior High School · STEM, with honors<small
+                    >Cebu Institute of Technology – University</small
+                  >
+                </dt>
+                <dd>Jun 2019 – Jul 2021</dd>
+              </div>
+              <div>
+                <dt>Junior High School<small>St. Mary’s Academy of Oslob</small></dt>
+                <dd>2015 – 2019</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+      </div>
+      <article id="project" hidden></article>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <p class="status"><i></i>Available for jobs &amp; internships</p>
+        <h2>Let’s talk</h2>
+        <div class="contact-methods">
+          <div class="contact-row">
+            <a href="mailto:sabandaldwightangelo@gmail.com">sabandaldwightangelo@gmail.com</a>
+            <button id="copy-email" class="copy-contact" aria-label="Copy email address" title="Copy email">
+              <svg aria-hidden="true"><use href="#copy" /></svg>
+            </button>
+          </div>
+          <div class="contact-row">
+            <a href="tel:+639560954120" aria-label="Call +63 956 095 4120">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7 3H4a1 1 0 0 0-1 1c0 9 8 17 17 17a1 1 0 0 0 1-1v-4l-5-2-2 2a15 15 0 0 1-6-6l2-2-2-5H7Z"
+                />
+              </svg>
+              <span>+63 956 095 4120</span>
+            </a>
+            <button
+              id="copy-phone"
+              class="copy-contact"
+              aria-label="Copy phone number"
+              title="Copy phone number"
+            >
+              <svg aria-hidden="true"><use href="#copy" /></svg>
+            </button>
+          </div>
+          <span id="notice" role="status"></span>
+        </div>
+        <p class="contact-note">Based in Cebu City, Philippines · UI/UX design &amp; front-end development</p>
+        <div class="socials">
+          <a
+            href="https://www.linkedin.com/in/dwight-angelo-sabandal-b2463b247"
+            rel="noopener"
+            target="_blank"
+            >LinkedIn <svg><use href="#ne" /></svg
+          ></a>
+          <a href="https://github.com/daas-me" rel="noopener" target="_blank"
+            >GitHub <svg><use href="#ne" /></svg
+          ></a>
+          <a href="Dwight_Angelo_Sabandal_Resume.pdf" download
+            >Résumé <svg><use href="#download" /></svg
+          ></a>
+        </div>
+        <div class="end">
+          <span>© <span id="year">2026</span> Dwight Angelo Sabandal</span
+          ><a href="#top"
+            >Back to top <svg class="up"><use href="#down" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="viewer" aria-labelledby="viewer-label">
+      <div class="viewer-bar">
+        <strong id="viewer-label"></strong
+        ><button id="magnify" aria-label="Zoom image" aria-pressed="false">+</button
+        ><button id="close-viewer" aria-label="Close expanded image">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div class="full-image"></div>
+    </dialog>
+  </body>
+</html>

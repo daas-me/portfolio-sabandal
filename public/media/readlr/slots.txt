@@ -1,0 +1,16 @@
+Readlr • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+Record MP4 with H.264 at 30 fps. Make the action clear with sound off.
+
+01-reading-world.png  •  2559 × 1336  •  Opening screen
+The reading world with Milo and the cover of The First Gate.
+
+02-books.mp4  •  1920 × 1002
+9.5 s. Browse the carousel and open Hall of Changing Words.
+
+03-word-building.mp4  •  1920 × 1010
+11.5 s. Match sounds, build “am” on the letter train and read it to open the gate.
+
+04-mascot.svg  •  600 × 600
+Milo in a resting pose. The transparent vector scales to any display size.

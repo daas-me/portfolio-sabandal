@@ -1,0 +1,12 @@
+BRLO • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+
+01-home.png  •  1640 × 1000  •  Opening screen
+Opening section of the promotional site with navigation.
+
+02-shortcuts.png  •  1640 × 1000
+About page with contact information and office hours.
+
+03-directory.png  •  1640 × 1000
+Business registry with the section filters and results visible.

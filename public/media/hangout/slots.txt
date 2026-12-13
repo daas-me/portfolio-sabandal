@@ -1,0 +1,18 @@
+HangOut • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+
+01-discover-web.png  •  1680 × 1080  •  Opening screen
+Desktop home with a hosted event and activity summary.
+
+02-discover-mobile.png  •  1170 × 2532  •  Opening screen
+Android home showing the same event in the feed.
+
+03-event-web.png  •  1680 × 1080
+Desktop event details with the date, location and RSVP visible.
+
+04-event-mobile.png  •  1170 × 2532
+Android details for the same event with the RSVP at the bottom.
+
+05-host-mobile.png  •  1170 × 2532
+Host dashboard with payment proofs waiting for review. Use sample names.

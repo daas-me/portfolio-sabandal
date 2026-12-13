@@ -1,0 +1,9 @@
+ShareHub • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+
+01-standup.png  •  1356 × 1155
+Sprint 5 daily progress log, days 6 and 7. Use only the excerpt with no personal or account information.
+
+02-sign-in.png  •  2559 × 1339
+The team’s ShareHub sign-in screen for CIT-U students, shown with Sprint 1 and the project preview.

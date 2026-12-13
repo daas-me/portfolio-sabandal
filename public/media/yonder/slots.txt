@@ -1,0 +1,18 @@
+Yonder • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+
+01-timeline.png  •  2545 × 1336  •  Opening screen
+Baguio weekend itinerary with daily activities and the running budget.
+
+02-tripboard.png  •  2543 × 1342
+Show those same stops as pinned photo cards.
+
+03-map.png  •  2543 × 1342
+Show the same trip on the map with its pins and budget.
+
+04-landing.png  •  2559 × 1341
+Capture the first visit with the boarding pass design.
+
+05-trips.png  •  2549 × 1342
+Show a returning traveler’s trip cards using sample data.

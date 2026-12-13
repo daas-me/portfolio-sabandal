@@ -1,0 +1,15 @@
+StudySync • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+
+01-tasks.png  •  1170 × 2532  •  Opening screen
+Android task list with sample deadlines.
+
+02-checkpoints.png  •  1170 × 2532
+Open one task with some checkpoints completed.
+
+03-schedule.png  •  1170 × 2532
+Today’s schedule with example classes and times.
+
+04-logo.png  •  512 × 512
+Transparent square StudySync app icon.

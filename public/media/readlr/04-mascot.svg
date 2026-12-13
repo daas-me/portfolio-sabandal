@@ -1,0 +1,51 @@
+<svg width="600" height="600" viewBox="8 0 284 296" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Milo current system model</title>
+  <desc id="desc">The current Readlr Milo character in a transparent resting pose.</desc>
+  <defs>
+    <radialGradient id="fur" cx="32%" cy="24%" r="85%">
+      <stop offset="0" stop-color="#b896ff"/><stop offset=".55" stop-color="#8b4ff0"/><stop offset="1" stop-color="#6430b7"/>
+    </radialGradient>
+    <radialGradient id="body" cx="35%" cy="20%" r="85%">
+      <stop offset="0" stop-color="#a576f5"/><stop offset="1" stop-color="#7138c5"/>
+    </radialGradient>
+    <radialGradient id="face" cx="40%" cy="25%" r="85%">
+      <stop offset="0" stop-color="#fffdf1"/><stop offset="1" stop-color="#ffe8ac"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="150" cy="279" rx="73" ry="10" fill="#305d50" opacity=".13"/>
+  <ellipse cx="119" cy="265" rx="27" ry="15" fill="url(#body)" transform="rotate(-8 119 265)"/>
+  <ellipse cx="181" cy="265" rx="27" ry="15" fill="url(#body)" transform="rotate(8 181 265)"/>
+  <path d="M113 168Q87 193 94 239Q99 266 150 267Q201 266 206 239Q213 193 187 168Z" fill="url(#body)"/>
+  <ellipse cx="150" cy="225" rx="34" ry="33" fill="url(#face)"/>
+  <path d="M107 230Q103 207 115 199" stroke="#cda6ff" opacity=".5" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <ellipse cx="91" cy="64" rx="26" ry="29" fill="url(#fur)" transform="rotate(-20 91 64)"/>
+  <ellipse cx="91" cy="64" rx="15" ry="18" fill="#ffa4d3" transform="rotate(-20 91 64)"/>
+  <ellipse cx="209" cy="64" rx="26" ry="29" fill="url(#fur)" transform="rotate(20 209 64)"/>
+  <ellipse cx="209" cy="64" rx="15" ry="18" fill="#ffa4d3" transform="rotate(20 209 64)"/>
+  <path d="M62 121C61 64 101 48 150 48C199 48 239 64 238 121C240 172 205 192 150 192C95 192 60 172 62 121Z" fill="url(#fur)"/>
+  <path d="M91 117C93 96 118 91 150 100C182 91 207 96 209 117C227 151 202 178 150 180C98 178 73 151 91 117Z" fill="url(#face)"/>
+  <path d="M126 57Q139 45 157 56Q153 45 166 51" stroke="#dbc9f5" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="97" cy="146" rx="14" ry="8" fill="#f58bb5" opacity=".65"/>
+  <ellipse cx="203" cy="146" rx="14" ry="8" fill="#f58bb5" opacity=".65"/>
+  <path d="M104 102Q116 95 128 101M173 101Q185 95 196 102" fill="none" stroke="#653396" stroke-width="3.5" stroke-linecap="round"/>
+  <ellipse cx="117" cy="125" rx="17" ry="20" fill="#fff"/>
+  <ellipse cx="183" cy="125" rx="17" ry="20" fill="#fff"/>
+  <ellipse cx="118" cy="127" rx="12" ry="15" fill="#392356"/>
+  <ellipse cx="182" cy="127" rx="12" ry="15" fill="#392356"/>
+  <circle cx="114" cy="122" r="4.5" fill="#fff"/><circle cx="178" cy="122" r="4.5" fill="#fff"/>
+  <circle cx="122" cy="132" r="2" fill="#b4a1e2"/><circle cx="186" cy="132" r="2" fill="#b4a1e2"/>
+  <path d="M143 140Q150 136 157 140Q156 147 150 148Q144 147 143 140" fill="#786084"/>
+  <path d="M137 155Q150 168 163 155" fill="none" stroke="#785365" stroke-width="3.5" stroke-linecap="round"/>
+
+  <path d="M117 181Q150 194 183 181L178 195Q150 207 122 195Z" fill="#2dd4af"/>
+  <path d="M160 198L177 216L178 194Z" fill="#0b9e89"/>
+  <ellipse cx="163" cy="196" rx="7" ry="6" fill="#9df5cf"/>
+  <ellipse cx="92" cy="214" rx="17" ry="30" fill="url(#fur)" transform="rotate(20 92 214)"/>
+  <ellipse cx="84" cy="232" rx="10" ry="8" fill="#cfb9eb"/>
+  <path d="M78 226L78 231M85 225L85 230" stroke="#9770c4" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="208" cy="214" rx="17" ry="30" fill="url(#fur)" transform="rotate(-20 208 214)"/>
+  <ellipse cx="216" cy="232" rx="10" ry="8" fill="#cfb9eb"/>
+  <path d="M212 225L212 230M219 226L219 231" stroke="#9770c4" stroke-width="2" stroke-linecap="round"/>
+</svg>

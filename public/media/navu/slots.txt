@@ -1,0 +1,19 @@
+NavU • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+Record MP4 with H.264 at 30 fps. Make the action clear with sound off.
+
+01-library.png  •  440 × 956
+Campus map with the university library preview open.
+
+02-route.png  •  440 × 956
+Route overview from NGE207 to GLE201.
+
+03-straight.png  •  440 × 956  •  Opening screen
+Straight-ahead guidance with the recovery action visible.
+
+04-turn.png  •  440 × 956  •  Opening screen
+Right turn with the updated arrow and instruction.
+
+05-ar.mp4  •  1170 × 2532  •  Opening screen
+6.77 s. Silent NavAR video prototype with arrows tracked to the paving under the covered walkway.

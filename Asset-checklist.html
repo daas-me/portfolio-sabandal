@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfolio asset checklist · Dwight Sabandal</title>
+    <link rel="icon" href="public/icon.svg" />
+    <style>
+      @font-face {
+        font-family: Inter;
+        src: url(public/a/inter.woff2);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          440 15px/1.55 Inter,
+          system-ui,
+          sans-serif;
+        color: #f5f6fc;
+        background: #080b14;
+        --muted: #b9bed1;
+        --line: #293047;
+        --accent: #99ece2;
+        --video: #ffce89;
+        color-scheme: dark;
+      }
+      main {
+        width: min(1120px, 91%);
+        margin: 0 auto;
+        padding: 48px 0 90px;
+      }
+      header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 24px;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(34px, 5vw, 54px);
+        letter-spacing: -0.06em;
+        line-height: 1.08;
+      }
+      header p {
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 650;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        margin-bottom: 14px;
+      }
+      progress {
+        display: block;
+        accent-color: var(--accent);
+        margin-top: 7px;
+        height: 12px;
+        width: 190px;
+      }
+      p,
+      small {
+        color: var(--muted);
+      }
+      p {
+        max-width: 90ch;
+        margin: 8px 0;
+      }
+      strong {
+        color: inherit;
+        font-weight: 640;
+      }
+      code {
+        font-size: 1.03em;
+        color: var(--accent);
+      }
+      .filters {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 25px 0;
+      }
+      button,
+      select {
+        border-radius: 24px;
+        border: 1px solid #484f68;
+        background: #121728;
+        padding: 9px 16px;
+        font:
+          550 14px Inter,
+          system-ui;
+        color: inherit;
+        cursor: pointer;
+      }
+      button[aria-pressed="true"] {
+        background: #edf1ff;
+        color: #101423;
+        border-color: #edf1ff;
+      }
+      button:hover,
+      select:hover {
+        border-color: var(--accent);
+      }
+      select {
+        margin-left: auto;
+        max-width: 100%;
+      }
+      section {
+        margin-top: 44px;
+        break-inside: avoid;
+      }
+      h2 {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        font-size: 27px;
+        letter-spacing: -0.045em;
+        padding-bottom: 12px;
+      }
+      h2 a {
+        color: var(--muted);
+        font:
+          450 14px Inter,
+          system-ui;
+        letter-spacing: 0;
+        text-underline-offset: 4px;
+        overflow-wrap: anywhere;
+      }
+      h2 a:hover {
+        color: var(--accent);
+      }
+      label {
+        display: grid;
+        align-items: center;
+        gap: 18px;
+        grid-template-columns: 24px 236px 154px 1fr;
+        padding: 17px 4px;
+        border-top: 1px solid var(--line);
+        cursor: pointer;
+      }
+      label:hover {
+        background: #ffffff05;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      input {
+        width: 19px;
+        height: 19px;
+        accent-color: var(--accent);
+        margin: 0;
+        cursor: pointer;
+      }
+      label b {
+        font:
+          560 15px Inter,
+          system-ui;
+        overflow-wrap: anywhere;
+        letter-spacing: -0.018em;
+      }
+      label small {
+        display: block;
+        font-size: 12px;
+        letter-spacing: 0.02em;
+        margin-top: 3px;
+      }
+      label:has(:checked) b {
+        color: var(--accent);
+      }
+      .video b {
+        color: var(--video);
+      }
+      .size {
+        font-variant-numeric: tabular-nums;
+        font-size: 15px;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      #empty {
+        margin-top: 32px;
+      }
+      @media (max-width: 830px) {
+        select {
+          margin-left: 0;
+        }
+        label {
+          grid-template-columns: 23px minmax(0, 1fr) auto;
+          gap: 9px 12px;
+        }
+        .note {
+          grid-column: 2/-1;
+        }
+      }
+      @media (max-width: 540px) {
+        main {
+          padding-top: 26px;
+        }
+        label {
+          grid-template-columns: 22px 1fr;
+        }
+        .size,
+        .note {
+          grid-column: 2;
+        }
+        header {
+          gap: 15px;
+        }
+        button,
+        select {
+          padding: 9px 13px;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          color: #111;
+          --muted: #313341;
+          --line: #ced0da;
+          --accent: #11665c;
+          --video: #783900;
+          color-scheme: light;
+        }
+        main {
+          width: 100%;
+          padding: 0;
+        }
+        .filters,
+        progress {
+          display: none;
+        }
+        section {
+          margin-top: 20px;
+        }
+        label {
+          grid-template-columns: 18px 185px 100px 1fr;
+          gap: 10px;
+          padding: 9px 0;
+        }
+        label b,
+        .note,
+        .size,
+        p {
+          font-size: 12px;
+        }
+        .note,
+        .size {
+          grid-column: auto;
+        }
+        h1 {
+          font-size: 24px;
+        }
+        h2 {
+          font-size: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p>Dwight Sabandal / Portfolio</p>
+          <h1>Asset checklist</h1>
+        </div>
+        <div>
+          <strong id="count" aria-live="polite"></strong
+          ><progress id="meter" aria-label="Prepared assets"></progress>
+        </div>
+      </header>
+      <p>
+        Start with the opening screens to fill every device in the Showcase. Use one file per entry. Sizes are
+        recommended width × height in pixels. Keep the interface upright and leave off browser bars and device
+        frames.
+      </p>
+      <p>
+        For phones, export a 390 × 844 frame at 3× or use a matching native capture. Keep controls clear of
+        the corners. Record H.264 MP4 at 30 fps. Make each clip understandable on mute. Use sample data.
+      </p>
+      <p>
+        Save files under <code>public/media</code>, run <code>npm run media</code> in the portfolio folder and
+        refresh. This checklist marks detected files automatically. You can also tick off work in progress in
+        this browser.
+      </p>
+      <div class="filters" role="group" aria-label="Filter assets">
+        <button data-filter="all" aria-pressed="true">All assets</button>
+        <button data-filter="opening" aria-pressed="false">Opening screens</button>
+        <button data-filter="video" aria-pressed="false">Videos</button>
+        <button data-filter="pending" aria-pressed="false">Remaining</button>
+        <select aria-label="Project">
+          <option value="">All projects</option>
+        </select>
+        <button id="print">Print</button>
+      </div>
+      <p id="empty" hidden>No matching assets. Try another project or filter.</p>
+      <div id="projects"></div>
+    </main>
+    <script src="asset-plan.js"></script>
+    <script src="public/media.js"></script>
+    <script>
+      const get = (s) => document.querySelector(s);
+      const items = [];
+      const filterButtons = document.querySelectorAll("[data-filter]");
+      const project = get("select");
+      let filter = "all";
+      const savedKey = "dwight.portfolio.assets.v1";
+      let saved = {};
+      try {
+        saved = JSON.parse(localStorage.getItem(savedKey)) || {};
+      } catch {}
+      for (const [id, { name, files }] of Object.entries(assetPlan)) {
+        project.add(new Option(name, id));
+        const group = document.createElement("section");
+        group.innerHTML =
+          "<h2>" + name + '<a href="public/media/' + id + '/">public/media/' + id + "/</a></h2>";
+        for (const [key, { filename, size, subject, opening }] of Object.entries(files)) {
+          const label = document.createElement("label");
+          const detected = projectMedia[key];
+          const video = filename.endsWith(".mp4");
+          const kind = video ? "Video" : "Image";
+          if (video) label.className = "video";
+          label.innerHTML =
+            '<input type="checkbox"><span><b></b><small></small></span><span class="size">' +
+            size.join(" × ") +
+            '</span><span class="note"></span>';
+          label.querySelector("b").textContent = detected ? detected.split("/").pop() : filename;
+          label.querySelector("small").textContent = [
+            kind,
+            opening ? "Opening screen" : "",
+            detected ? "In folder" : "",
+          ]
+            .filter(Boolean)
+            .join(" · ");
+          label.querySelector(".note").textContent = subject;
+          const box = label.querySelector("input");
+          box.checked = !!detected || !!saved[key];
+          box.disabled = !!detected;
+          box.onchange = () => {
+            saved[key] = box.checked;
+            try {
+              localStorage.setItem(savedKey, JSON.stringify(saved));
+            } catch {}
+            refresh();
+          };
+          group.append(label);
+          items.push({ id, box, label, video, opening });
+        }
+        get("#projects").append(group);
+      }
+      function refresh() {
+        let ready = 0,
+          shown = 0;
+        for (const { id, box, label, video, opening } of items) {
+          if (box.checked) ready++;
+          const match =
+            filter === "all" ||
+            (filter === "opening" && opening) ||
+            (filter === "video" && video) ||
+            (filter === "pending" && !box.checked);
+          label.hidden = !match || !!(project.value && id !== project.value);
+          if (!label.hidden) shown++;
+        }
+        for (const s of document.querySelectorAll("section"))
+          s.hidden = !s.querySelector("label:not([hidden])");
+        get("#meter").max = items.length;
+        get("#meter").value = ready;
+        get("#count").textContent = ready + " / " + items.length + " ready · " + shown + " shown";
+        get("#empty").hidden = shown !== 0;
+      }
+      for (const button of filterButtons)
+        button.onclick = () => {
+          filter = button.dataset.filter;
+          for (const b of filterButtons) b.setAttribute("aria-pressed", String(b === button));
+          refresh();
+        };
+      project.onchange = refresh;
+      get("#print").onclick = () => window.print();
+      refresh();
+    </script>
+  </body>
+</html>

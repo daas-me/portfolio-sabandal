@@ -1,0 +1,8 @@
+node_modules/
+tmp/
+*.zip
+portfolio-preview.jpg
+Project-inventory.md
+.DS_Store
+previous-media/
+__pycache__/

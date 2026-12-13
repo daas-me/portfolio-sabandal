@@ -1,0 +1,12 @@
+HarborHop • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+
+01-passenger.png  •  1640 × 1000  •  Opening screen
+Passenger search results with sailing times, seats and fares.
+
+02-admin.png  •  1640 × 1000
+Administrator dashboard with booking controls and sample counts.
+
+03-full-page.png  •  1640 × 1000
+Round-trip search panel on the harbor background.

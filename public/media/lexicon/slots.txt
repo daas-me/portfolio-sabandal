@@ -1,0 +1,31 @@
+Lexicon • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+Record MP4 with H.264 at 30 fps. Make the action clear with sound off.
+
+01-home.png  •  1170 × 2532  •  Opening screen
+Hotel home with the hero photograph and booking entry point.
+
+02-search.png  •  1170 × 2532
+Show the search form with sample dates and guest count.
+
+03-dates.png  •  1170 × 2532  •  Opening screen
+Show the calendar with a highlighted stay.
+
+04-rooms.png  •  1170 × 2532  •  Opening screen
+Capture room options, prices and amenities.
+
+05-review.png  •  1170 × 2532
+Booking summary with the dates, room and total.
+
+06-brand.png  •  1920 × 1080
+One identity board with the mark, stationery, brochure and selected UI.
+
+07-cover.webp  •  1920 × 1080
+Brand presentation cover with the hotel and gold wordmark. Also used as the video poster.
+
+08-positioning.webp  •  1920 × 1080
+Luxury for All slide from the Lexicon brand presentation.
+
+09-pitch.mp4  •  1920 × 1080
+Full silent concept pitch, 30.53 seconds. Chapter links are timed to this cut.

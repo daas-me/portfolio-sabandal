@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="2532" viewBox="0 0 440 952.205128" fill="none" font-family="Inter, Arial, sans-serif">
+ <defs>
+  <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+   <stop stop-color="#0A1023" stop-opacity=".68"/><stop offset=".14" stop-color="#111529" stop-opacity=".16"/>
+   <stop offset=".28" stop-color="#101628" stop-opacity="0"/><stop offset=".71" stop-color="#091126" stop-opacity="0"/>
+   <stop offset=".84" stop-color="#0C1326" stop-opacity=".47"/><stop offset="1" stop-color="#090D1B" stop-opacity=".88"/>
+  </linearGradient>
+  <linearGradient id="direction" x1="0" x2="1" y1=".2" y2=".8"><stop stop-color="#344AAF"/><stop offset="1" stop-color="#506EFC"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".29"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".11"/></linearGradient>
+  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#EC3431"/><stop offset="1" stop-color="#C61622"/></linearGradient>
+  <filter id="shadow" x="-.30" y="-.6" width="1.6" height="2.2"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#081433" flood-opacity=".24"/></filter>
+ </defs>
+ <rect id="contrast" width="440" height="952.21" fill="url(#shade)"/>
+ <g id="Navigation" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="45" cy="75" r="22" fill="url(#glass)" stroke-opacity=".45"/>
+  <path d="M57 75H34m0 0 9-9m-9 9 9 9" stroke-width="2.5"/>
+  <g transform="translate(175 62)" stroke-width="1.9">
+   <path d="M1 8V4Q1 1 4 1h4m10 0h4q3 0 3 3v4m0 10v4q0 3-3 3h-4M8 25H4q-3 0-3-3v-4"/>
+   <path d="m13 5 7 4v8l-7 4-7-4V9Zm-7 4 7 4 7-4m-7 4v8" stroke-width="1.65"/>
+  </g>
+  <text x="209" y="81.5" fill="#fff" stroke="none" font-weight="700" font-size="19" letter-spacing="-.55">NavAR</text>
+  <circle cx="395" cy="75" r="22" fill="url(#glass)" stroke-opacity=".45"/>
+  <path stroke-width="1.7" d="M381 73a14.5 14.5 0 0 1 28 0m-28 5a14.5 14.5 0 0 0 28 0"/>
+  <text x="395" y="79" text-anchor="middle" stroke="none" fill="#fff" font-size="10.5" letter-spacing=".3" font-weight="800">SOS</text>
+ </g>
+ <g id="Direction">
+  <rect x="84" y="132" width="272" height="75" rx="16" filter="url(#shadow)" fill="url(#direction)"/>
+  <rect x="84.5" y="132.5" width="271" height="74" rx="15.5" stroke="#fff" stroke-opacity=".28"/>
+  <path d="M123 150q2.2-4.8 4.5 0l15 34q1.6 4.4-2.6 2.6l-14.7-7.3-14.7 7.3q-4.2 1.8-2.5-2.6Z" fill="#fff"/>
+  <text x="161" y="167.4" fill="#fff" font-size="20.5" font-weight="700" letter-spacing="-.64">Straight Ahead</text>
+  <text x="162" y="186.4" fill="#fff" font-size="12.5" font-weight="500">Toward GLE201</text>
+ </g>
+ <g id="Map tools" stroke="white" stroke-linejoin="round" stroke-linecap="round">
+  <g transform="translate(398 665)">
+   <circle r="19" stroke-opacity=".42" fill="#12182B" fill-opacity=".46"/>
+   <circle r="8" stroke-width="1.6"/><path d="M-11 0h4M11 0H7M0-11v4M0 11V7" stroke-width="1.8"/><circle r="3.5" fill="#fff" stroke="none"/>
+  </g>
+  <g transform="translate(398 716)">
+   <circle r="19" stroke-opacity=".42" fill="#12182B" fill-opacity=".46"/>
+   <path d="M-10-4 0-9l10 5L0 1Zm0 4L0 5l10-5m-20 4L0 9l10-5" stroke-width="1.6"/>
+  </g>
+ </g>
+ <g id="Route">
+  <rect x="22" y="770" width="396" height="74" rx="15" fill="#101B35" fill-opacity=".54"/>
+  <rect x="22" y="770" width="396" height="74" rx="15" fill="url(#glass)" stroke="white" stroke-opacity=".4"/>
+  <path d="M51 821c-4-5-11-13-11-18a11 11 0 1 1 22 0c0 5-7 13-11 18Z" fill="#364DBA" stroke="#D4DEFF" stroke-width="1.6"/><circle cx="51" cy="803" r="4.1" fill="white"/>
+  <text x="72" y="805" font-size="14" font-weight="700" fill="#fff" letter-spacing="-.35">Current Location</text>
+  <text x="72" y="822" font-size="12" fill="white" font-weight="500" opacity=".92">NGE207</text>
+  <path d="M209 807h21l-7-7m7 7-7 7" stroke="white" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="268" cy="807" r="12.4" fill="#FF751F" stroke="#FFE4C4" stroke-width="1.2"/><circle cx="268" cy="807" r="6.8" fill="white"/>
+  <text x="291" y="805" font-weight="700" font-size="14" fill="#fff" letter-spacing="-.35">Destination</text>
+  <text x="291" y="822" font-size="12" font-weight="500" fill="#fff" opacity=".92">GLE201</text>
+ </g>
+ <g id="Actions" fill="#fff">
+  <rect x="22" y="857" width="192" height="53" rx="12" fill="url(#glass)" stroke="white" stroke-opacity=".5"/>
+  <path d="M81 892c-4-5-8-9-8-13a8 8 0 1 1 16 0c0 4-4 8-8 13Zm-5-1q-6 4 5 4t5-4" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="81" y="883" font-weight="700" text-anchor="middle" font-size="11">?</text>
+  <text x="99" y="890" font-weight="600" font-size="17" letter-spacing="-.4">I’m Lost</text>
+  <rect x="226" y="857" width="192" height="53" rx="12" fill="url(#red)" stroke="#FFB2AD" stroke-opacity=".5"/>
+  <path d="m277 874 17 18m0-18-17 18" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="304" y="890" font-weight="600" font-size="17" letter-spacing="-.4">Cancel</text>
+ </g>
+</svg>

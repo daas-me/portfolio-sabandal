@@ -1,0 +1,242 @@
+/* Ten weeks, including the gap before the fourth sprint. */
+.sprint-chart {
+  --labels: 36%;
+  --week: #ffffff17;
+  font-variant-numeric: tabular-nums;
+}
+.sprint-chart .choices {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+.sprint-chart .choices button,
+.sprint-row,
+.sprint-axis {
+  display: grid;
+  grid-template-columns: var(--labels) 1fr;
+  align-items: center;
+  padding: 0 3%;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+.sprint-axis {
+  margin-bottom: 0.7em;
+  color: #e4c1bb;
+  font-size: 0.78em;
+  font-weight: 510;
+}
+.sprint-axis > span + span {
+  display: flex;
+  justify-content: space-between;
+}
+.sprint-name {
+  display: flex;
+  gap: 0.7em;
+  align-items: center;
+}
+.sprint-name span {
+  opacity: 0.8;
+  font-size: 0.8em;
+}
+.sprint-track {
+  align-self: stretch;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  align-items: center;
+  border-right: 1px solid var(--week);
+  background: linear-gradient(90deg, var(--week) 1px, transparent 1px) 0 0 / 10% 100%;
+}
+.sprint-track span {
+  height: 0.95em;
+  border-radius: 1em;
+  background: linear-gradient(110deg, #ffcbaa, #fa8076);
+  box-shadow:
+    inset 0 1px #ffffffa8,
+    0 3px 14px #ff866a45;
+  transform-origin: left;
+  transition: transform 0.6s var(--ease);
+}
+.sprint-preview {
+  width: 91%;
+  padding: 6%;
+  border-radius: 1.5em;
+  border: 1px solid #ffc2b580;
+  background: linear-gradient(125deg, #ffffff26, #ffffff03 60%), #3e1423ad;
+  box-shadow:
+    inset 0 1px #ffffff42,
+    0 2em 4em #19030d69;
+  text-align: left;
+  font-size: clamp(12px, 1.35vw, 19px);
+  transform: rotateY(10deg) rotateZ(3deg);
+}
+.sprint-preview > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1em;
+}
+.sprint-preview strong {
+  font-size: 1.45em;
+  letter-spacing: -0.06em;
+}
+.sprint-preview > div:first-child span {
+  font-size: 0.77em;
+  color: #ffdace;
+}
+.sprint-row {
+  height: 2.36em;
+  border-top: 1px solid var(--line);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sprint-preview .sprint-track span {
+    transform: scaleX(calc(1 - var(--in) * 0.94));
+  }
+  .sharehub .visual a:hover .sprint-preview {
+    transform: none;
+  }
+  .sprint-preview {
+    transition: transform 0.6s var(--ease);
+  }
+}
+.case-sharehub .sprint-log,
+.sprint-notes {
+  display: grid;
+  align-items: center;
+  gap: clamp(28px, 5vw, 76px);
+  grid-template-columns: 1.06fr 1fr;
+  max-width: 1120px;
+}
+.sprint-log .sprint-chart {
+  margin-top: 2em;
+}
+.sprint-chart .choices button {
+  min-height: 50px;
+  border-radius: 10px;
+  font-size: inherit;
+  background: none;
+  border-color: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+.sprint-chart .choices button:hover {
+  background: #ffffff10;
+}
+.sprint-chart .choices button[aria-pressed="true"] {
+  --week: #35131b23;
+  color: #32121b;
+  background: #ffddd1;
+}
+.sprint-chart button[aria-pressed="true"] .sprint-track span {
+  background: #982c38;
+}
+.sprint-chart button:focus-visible {
+  z-index: 1;
+}
+.sprint-log .stage h3 {
+  margin-top: 16px;
+}
+.sprint-log p {
+  font-size: clamp(16px, 1.28vw, 19px);
+  margin-top: 1em;
+  line-height: 1.6;
+  color: #eee4e7;
+}
+.sprint-notes .still {
+  padding: clamp(42px, 5vw, 56px) 5% 5%;
+  background: white;
+}
+.sprint-notes .still span {
+  top: 5px;
+  right: 5px;
+  height: 32px;
+  width: 32px;
+}
+.sprint-notes figcaption {
+  text-align: center;
+}
+@media (max-width: 960px) {
+  .case-sharehub .sprint-log,
+  .sprint-notes {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 590px;
+  }
+  .sprint-log .sprint-chart {
+    margin-top: 1.25em;
+  }
+  .sprint-log .stage {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+  }
+}
+@media (max-width: 760px) {
+  .sprint-preview {
+    font-size: clamp(11px, 3.2vw, 18px);
+  }
+}
+@media (max-width: 520px) {
+  .sprint-chart {
+    --labels: 39%;
+    font-size: 14px;
+  }
+  .sprint-preview .sprint-chart {
+    font-size: inherit;
+  }
+  .sprint-chart .choices button {
+    min-height: 44px;
+  }
+  .sprint-name {
+    gap: 0.4em;
+  }
+  .sprint-log .stage h3 {
+    margin-top: 10px;
+  }
+}
+
+.sharehub .browser .panel img {
+  object-fit: contain;
+  background: #f1f1f3;
+}
+.sharehub .browser {
+  aspect-ratio: 1.79;
+}
+.access-preview {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  margin-top: 20px;
+  border-radius: 16px;
+  border: 1px solid #ffddd138;
+  padding: 9px 16px 9px 9px;
+  width: 100%;
+  gap: clamp(10px, 1.3vw, 18px);
+  background: linear-gradient(120deg, #ffffff10, #ffffff04);
+  color: #ffe0d8;
+  font-weight: 530;
+  font-size: 15px;
+  cursor: zoom-in;
+}
+.access-preview:hover {
+  background-color: #ffddd115;
+}
+.access-preview img {
+  width: 36%;
+  max-width: 150px;
+  border-radius: 9px;
+  aspect-ratio: 2559/1339;
+  object-fit: contain;
+}
+.access-preview svg {
+  margin-left: auto;
+}
+@media (min-width: 961px) {
+  .case-sharehub .sprint-log {
+    align-items: start;
+  }
+}
+@media (max-width: 520px) {
+  .access-preview {
+    padding: 8px 10px 8px 8px;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}

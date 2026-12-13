@@ -1,0 +1,15 @@
+RoutaGo • Recommended exports in pixels (width × height)
+Export the interface without a browser toolbar or device frame.
+Use one file per name. Run npm run media in the project folder and refresh.
+
+01-chat.png  •  1640 × 1000  •  Opening screen
+Initial chat screen with the welcome message and input.
+
+02-sm-city.png  •  1640 × 1000
+Sample SM City to Colon response. Include the boarding point and jeepney code.
+
+03-route-finder.png  •  1640 × 1000
+Route Explorer showing the 01K route from V. Urgello Street to Parkmall.
+
+04-logo.png  •  512 × 512
+Transparent square app mark. Keep the artwork clear of the corners.
