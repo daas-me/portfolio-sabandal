@@ -177,16 +177,16 @@ const projects = [
     name: "StudySync",
     tint: "#ace1db",
     color: "#22615c",
-    title: "My first Android app, one deadline at a time.",
+    title: "My first Android app, built around the time between classes.",
     intro:
-      "StudySync was my first Android project. A teammate and I built a student organizer for schedules, tasks and journal entries. Try the sample checklist above to see how a task tracks progress.",
+      "Trixie Ann Rentuma and I built StudySync in Kotlin. We wanted to see how much time we had before our next class and what we could finish in that gap.",
     role: "Android development & wireframing · Team",
     tools: "Kotlin, Android Studio",
-    question: "What does a student need between classes?",
+    question: "What fits before the next class?",
     insight:
-      "We used early wireframes to decide what should appear first. The schedule opens on today’s classes and the task list puts the closest deadline first.",
+      "When we sketched the timetable, we put a countdown above the class list. A student heading to MATH 211 can see how much time is left, then find the room and start time on the same card.",
     contribution:
-      "A task like “submit a team report” hides several smaller steps. We added checkpoints so students could mark one step complete and see how much was left. It taught me how a change in task state should update the screen.",
+      "I learned to treat progress and submission as separate decisions. Checking off the last step in a report updates the count on its card. The student still decides when to mark the assignment complete.",
     links: [],
   },
 ];

@@ -92,8 +92,8 @@ const sceneInfo = {
   },
   studysync: {
     type: "My first Android project",
-    copy: "A student organizer built with Kotlin. Try the task checkpoint interaction.",
-    labels: ["Tasks", "Checkpoints", "Schedule"],
+    copy: "We built a Kotlin planner that counts down to the next class, tracks assignment steps and keeps a photo journal.",
+    labels: studyScreens.map((s) => s.label),
   },
 };
 const mediaSets = {
@@ -106,7 +106,7 @@ const mediaSets = {
   brlo: ["brlo1", "brlo3", "brlo2"],
   routago: ["route2", "route4"],
   sharehub: ["standup", "shareAccess"],
-  studysync: ["study1", "study2", "study3"],
+  studysync: studyScreens.map((s) => s.key),
 };
 const awardBadge = `<span class="honor"><svg viewBox="0 0 24 24"><path d="M7 3h10v5c0 8-10 8-10 0zm0 2H3q0 6 5 6m9-6h4q0 6-5 6m-4 3v6m-5 1h10"/></svg>ICONRES 2026 · Presenter &amp; team award</span>`;
 const frame = (content, cls) => `<span class="hardware ${cls}"><span class="panel">${content}</span></span>`;
@@ -135,7 +135,7 @@ function sceneArt(id, i = 0) {
         ? sprintPreview()
         : frame(asset("shareAccess", "ShareHub sign-in screen for CIT-U students"), "browser");
     case "studysync":
-      return frame(img(), "mobile front");
+      return frame(img(1), "mobile rear") + frame(img(), "mobile front");
   }
 }
 function scene(p, i) {

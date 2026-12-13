@@ -2,14 +2,23 @@ StudySync • Recommended exports in pixels (width × height)
 Export the interface without a browser toolbar or device frame.
 Use one file per name. Run npm run media in the project folder and refresh.
 
-01-tasks.png  •  1170 × 2532  •  Opening screen
-Android task list with sample deadlines.
+01-welcome.jpeg  •  1080 × 2340  •  Opening screen
+Sign-in screen. The case study also uses the cap and arrows at the top as the logo.
 
-02-checkpoints.png  •  1170 × 2532
-Open one task with some checkpoints completed.
+02-schedule.jpeg  •  1080 × 2340  •  Opening screen
+Monday timetable and countdown to MATH 211.
 
-03-schedule.png  •  1170 × 2532
-Today’s schedule with example classes and times.
+03-tasks.jpeg  •  1080 × 2340
+Activity 1 before adding checkpoints (0/0).
 
-04-logo.png  •  512 × 512
-Transparent square StudySync app icon.
+04-checkpoints.jpeg  •  1080 × 2340
+Activity 1 with two unchecked checkpoints (0/2).
+
+05-journal.jpeg  •  1080 × 2340
+Journal entry with a campus photo and date.
+
+06-settings.jpeg  •  1080 × 2340
+Profile, notification switch and developer link.
+
+07-team.jpeg  •  1080 × 2340
+About the Developers with both team members.

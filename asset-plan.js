@@ -1,6 +1,7 @@
 // These dimensions are export targets. The site accepts other resolutions of the same shape.
 const assetPlan = (() => {
   const phone = [1170, 2532];
+  const studyPhone = [1080, 2340];
   const desktop = [1640, 1000];
   const wide = [1920, 1080];
   const navScreen = [440, 956];
@@ -204,10 +205,31 @@ const assetPlan = (() => {
     studysync: {
       name: "StudySync",
       files: {
-        study1: item("01-tasks.png", phone, "Android task list with sample deadlines.", true),
-        study2: item("02-checkpoints.png", phone, "Open one task with some checkpoints completed."),
-        study3: item("03-schedule.png", phone, "Today’s schedule with example classes and times."),
-        ss: item("04-logo.png", logo, "Transparent square StudySync app icon."),
+        studyWelcome: item(
+          "01-welcome.jpeg",
+          studyPhone,
+          "Sign-in screen. The case study also uses the cap and arrows at the top as the logo.",
+          true,
+        ),
+        studySchedule: item(
+          "02-schedule.jpeg",
+          studyPhone,
+          "Monday timetable and countdown to MATH 211.",
+          true,
+        ),
+        studyTasks: item("03-tasks.jpeg", studyPhone, "Activity 1 before adding checkpoints (0/0)."),
+        studySteps: item(
+          "04-checkpoints.jpeg",
+          studyPhone,
+          "Activity 1 with two unchecked checkpoints (0/2).",
+        ),
+        studyJournal: item("05-journal.jpeg", studyPhone, "Journal entry with a campus photo and date."),
+        studySettings: item(
+          "06-settings.jpeg",
+          studyPhone,
+          "Profile, notification switch and developer link.",
+        ),
+        studyTeam: item("07-team.jpeg", studyPhone, "About the Developers with both team members."),
       },
     },
   };
