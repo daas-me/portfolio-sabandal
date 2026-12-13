@@ -106,6 +106,11 @@ async function check(browser, width) {
   await page.locator('.sharehub img[src$="02-sign-in.png"]').evaluate((img) => img.decode());
   await page.click('.sharehub .pager [data-slide="-1"]');
   await page.waitForSelector(".sharehub .sprint-preview");
+  const studyCover = page.locator(".studysync .front img");
+  assert.match(await studyCover.getAttribute("src"), /studysync\/01-welcome\.jpeg$/);
+  await page.click('.studysync .pager [data-slide="1"]');
+  assert.match(await studyCover.getAttribute("src"), /studysync\/02-schedule\.jpeg$/);
+  await page.click('.studysync .pager [data-slide="-1"]');
   for (let i = 0; i < 10; i++) {
     const card = cards.nth(i);
     const id = (await card.getAttribute("href")).split("/")[1];
@@ -181,10 +186,43 @@ async function check(browser, width) {
     }
     if (id === "routago") await page.click(".reset");
     if (id === "studysync") {
+      const tour = page.locator(".study-tour");
+      const logo = await tour.locator(".study-logo img").getAttribute("src");
+      assert.equal(logo, await studyCover.getAttribute("src"));
+      const visit = async (selector, key) => {
+        await tour.locator(selector).click();
+        const shot = tour.locator('[data-zoom="' + key + '"] img');
+        assert.deepEqual(
+          await shot.evaluate(async (img) => {
+            await img.decode();
+            return [img.naturalWidth, img.naturalHeight];
+          }),
+          [1080, 2340],
+        );
+        assert.equal(await tour.locator('[aria-pressed="true"]').count(), 1);
+      };
+      await visit('[data-index="0"]', "studyWelcome");
+      assert.equal(await tour.locator(".device img").getAttribute("src"), logo);
+      await visit(".sign-in", "studySchedule");
+      await visit('[data-screen="studyTasks"]', "studyTasks");
+      assert.match(await tour.locator(".caption").innerText(), /0\/0/);
+      await visit('[data-index="3"]', "studySteps");
+      assert.match(await tour.locator(".caption").innerText(), /0\/2/);
+      await visit('[data-screen="studyJournal"]', "studyJournal");
+      await visit('[data-screen="studySettings"]', "studySettings");
+      await visit(".about-team", "studyTeam");
+      await visit(".back", "studySettings");
+      await visit(".back", "studyJournal");
       await page.locator(".checkpoint input").first().check();
-      assert.match(await page.innerText("output"), /1 . 4 complete/);
+      assert.equal(await page.innerText(".checkpoint output"), "1 / 2 complete");
+      await page.locator('.checkpoint [data-index="1"]').click();
+      assert.equal(await page.innerText(".checkpoint output"), "0 / 4 complete");
       await page.locator('.checkpoint [data-index="0"]').click();
-      assert.match(await page.innerText("output"), /0 . 3 complete/);
+      assert.equal(await page.innerText(".checkpoint output"), "1 / 2 complete");
+      await page.locator(".checkpoint input").last().check();
+      assert.equal(await page.innerText(".checkpoint output"), "2 / 2 complete");
+      await page.locator(".checkpoint input").first().uncheck();
+      assert.equal(await page.innerText(".checkpoint output"), "1 / 2 complete");
     }
     for (const player of await page.locator("video").all()) {
       const played = await player.evaluate(async (v) => {

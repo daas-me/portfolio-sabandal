@@ -13,7 +13,7 @@ Open [the local portfolio](http://127.0.0.1:4173/). Press Ctrl+C in the terminal
 
 ## Add project screens
 
-Open the [asset checklist](Asset-checklist.html) in your browser to track all 44 assets. Choose **Opening screens** to fill all 14 device screens first, or **Videos** for the four videos. The checklist stays in the source folder and reads `asset-plan.js` and `public/media.js` locally.
+Open the [asset checklist](Asset-checklist.html) in your browser to track all 47 assets. Choose **Opening screens** to fill all 15 device screens first, or **Videos** for the four videos. The checklist stays in the source folder and reads `asset-plan.js` and `public/media.js` locally.
 
 Missing assets leave a blank device screen. Each project's `slots.txt` file inside [public/media](public/media/) lists the filename, pixel dimensions and shot. Use those sizes as export targets. Keep the proportions of the interface when using a different native resolution.
 
@@ -34,7 +34,7 @@ The first four projects have full-width scroll animations. The showcase adds pre
 | [BRLO](public/media/brlo/slots.txt) | 01-home | Desktop |
 | [RoutaGo](public/media/routago/slots.txt) | 01-chat | Desktop |
 | [ShareHub](public/media/sharehub/slots.txt) | 01-standup and 02-sign-in | Daily progress record and team sign-in screen |
-| [StudySync](public/media/studysync/slots.txt) | 01-tasks | Phone |
+| [StudySync](public/media/studysync/slots.txt) | 01-welcome and 02-schedule | Android sign-in and timetable |
 
 ## Edit and check
 
@@ -62,7 +62,7 @@ These notes stay with the project source. Keep the underlying research and team 
 | HarborHop and BRLO | The supplied context and screenshots cover the Barkota integration and the 2025–26 school registry. The second BRLO screenshot has a legacy filename and shows the About page. |
 | RoutaGo | `CogentX_ Midterm Project Proposal (1).pdf`, pp. 1–2 and 5, and `RoutaGo - CogentX PPT (1).pdf`, slides 7–14. The third screenshot shows Route Explorer for 01K. |
 | ShareHub | The five sprint reports establish dates, roles and reviews. Sprint 1, p. 10, documents GitHub troubleshooting. Sprint 5, p. 6, supplies the excerpt for days 6 and 7. The original sign-in screenshot illustrates the team’s first milestone. |
-| StudySync | The task interaction uses example data. The three mobile screens and the app icon are still open in the checklist. |
+| StudySync | Seven original 1080 × 2340 Android screenshots supply the tour. The logo comes from the sign-in screen. If the captures change, check the logo framing and navigation targets in `public/cases.css`. The sample checklist illustrates the checkpoint counts in `TaskAdapter.kt` and the ten-step limit in `AddEditTasksActivity.kt`. |
 
 The December 14 LinkedIn text supplies the work history, education and credentials. The original résumé supplies the working scholar dates. All four résumé links use an unchanged copy of the owner’s PDF at `public/Dwight_Angelo_Sabandal_Resume.pdf`. The site does not sync profile changes automatically.
 

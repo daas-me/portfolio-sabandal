@@ -169,8 +169,7 @@ figcaption {
   position: relative;
 }
 .still,
-.demo video,
-.study-screens video {
+.demo video {
   position: relative;
   display: block;
   border-radius: 17px;
@@ -210,8 +209,7 @@ button.still {
   transform: scale(1.12);
 }
 .still.device,
-.stage video.device,
-.study-screens video {
+.stage video.device {
   height: auto;
   width: clamp(190px, 17.5vw, 270px);
   aspect-ratio: 0.477;
@@ -573,7 +571,7 @@ button.still {
 }
 /* Chat, teamwork and task demos */
 .demo .chat,
-.demo .planner {
+.extra .planner {
   max-width: 1100px;
   gap: 6%;
 }
@@ -583,8 +581,7 @@ button.still {
 .chat .stage {
   width: 65%;
 }
-.chat-brand,
-.study-logo {
+.chat-brand {
   width: 88px;
   border-radius: 20px;
   margin-bottom: 19px;
@@ -653,13 +650,126 @@ progress {
   accent-color: #82eae1;
   height: 11px;
 }
-.study-screens {
-  display: flex;
-  justify-content: space-around;
-  gap: 16px;
+/* StudySync */
+.case-studysync .demo {
+  background:
+    radial-gradient(ellipse 45% 85% at 74% 52%, #387d77 0%, transparent 86%),
+    linear-gradient(125deg, #0d272a, #09181e 64%);
 }
-.study-screens .device {
-  width: 26%;
+.study-tour {
+  display: grid;
+  grid-template-columns: 50% 42%;
+  gap: 8%;
+  align-items: center;
+}
+.study-brand {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+.study-logo {
+  display: block;
+  width: 76px;
+  aspect-ratio: 1;
+  border-radius: 24%;
+  overflow: hidden;
+  box-shadow:
+    0 8px 24px #0003,
+    0 0 0 1px #ffffff50;
+}
+/* Frame the 500px square at (296, 228) in the unmodified sign-in screenshot. */
+.study-logo img {
+  width: 216%;
+  max-width: none;
+  transform: translate(-27.4074%, -9.7436%);
+}
+.study-count {
+  display: block;
+  color: #8edbd1;
+  font-variant-numeric: tabular-nums;
+}
+.study-copy h3 {
+  font-size: clamp(32px, 3.7vw, 52px);
+}
+.study-copy .caption {
+  text-align: left;
+  margin: 18px 0 28px;
+  max-width: 43ch;
+  min-height: 4.65em;
+  color: #dbefee;
+}
+.study-copy .choices {
+  justify-content: flex-start;
+}
+.study-tour .stage {
+  width: clamp(206px, 23vw, 272px);
+  justify-self: center;
+  isolation: isolate;
+}
+.study-tour .stage:before {
+  content: "";
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%) rotate(-25deg);
+  width: 160%;
+  height: 117%;
+  border-radius: 50%;
+  border: 1px solid #affff530;
+  box-shadow:
+    0 0 0 34px #acffec08,
+    0 0 0 75px #acffec06;
+  pointer-events: none;
+  z-index: -1;
+}
+.study-tour .device {
+  width: 100%;
+  aspect-ratio: 1080 / 2340;
+  border: 0;
+  border-radius: 10% / 4.62%;
+  box-shadow:
+    0 0 0 5px #080c12,
+    0 0 0 6.5px #8dafad,
+    0 24px 65px #0008;
+  overflow: visible;
+}
+.study-tour .device img {
+  border-radius: inherit;
+  object-fit: contain;
+}
+.study-tour .device span {
+  top: 0;
+  right: -50px;
+  background: #103239;
+}
+.study-nav,
+.study-tour .study-tap {
+  position: absolute;
+}
+.study-nav {
+  inset: 90% 0 1.8%;
+  display: flex;
+}
+.study-nav .study-tap {
+  position: relative;
+  flex: 1;
+}
+.study-tap {
+  border-radius: 8px;
+}
+.study-tap:is(:hover, :focus-visible) {
+  background: #4bc1b425;
+  box-shadow: inset 0 0 0 2px #24897f;
+}
+.study-tap.sign-in {
+  inset: 80.6% 6.3% 12.3%;
+  border-radius: 99px;
+}
+.study-tap.back {
+  inset: 4.25% 88% 89% 0;
+}
+.study-tap.about-team {
+  inset: 86% 7.4% 7%;
 }
 /* Image inspection */
 dialog {
@@ -874,7 +984,7 @@ html:has(dialog[open]) {
   .demo .stepper,
   .case-lexicon .stepper,
   .demo .chat,
-  .demo .planner,
+  .extra .planner,
   .map-detail,
   .long-page {
     flex-direction: column;
@@ -940,8 +1050,7 @@ html:has(dialog[open]) {
     width: 36px;
     height: 36px;
   }
-  .chat-brand,
-  .study-logo {
+  .chat-brand {
     margin: 0 auto 15px;
   }
   .chat .choices {
@@ -951,9 +1060,48 @@ html:has(dialog[open]) {
     border-radius: 19px;
     padding: 18px;
   }
-  .case .study-screens .device {
-    border-radius: 11px;
-    border-width: 2px;
+  .case-studysync .demo {
+    background: radial-gradient(ellipse at 49% 73%, #326e6a, #0b2025 61%);
+  }
+  .study-tour {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 30px;
+    text-align: center;
+    padding-bottom: 8px;
+  }
+  .study-brand,
+  .study-copy .choices {
+    justify-content: center;
+  }
+  .study-brand {
+    margin-bottom: 15px;
+    text-align: left;
+    gap: 12px;
+  }
+  .study-logo {
+    width: 54px;
+  }
+  .study-copy h3 {
+    font-size: min(7vw, 28px);
+  }
+  .study-copy .caption {
+    text-align: center;
+    margin: 12px auto 18px;
+  }
+  .study-copy .choices button {
+    padding: 9px 10px;
+  }
+  .study-tour .stage {
+    width: min(54vw, 206px);
+  }
+  .study-tour .device span {
+    right: -42px;
+  }
+  @media (max-width: 360px) {
+    .study-copy .caption {
+      min-height: 6.2em;
+    }
   }
   .viewer-bar {
     padding: 8px 12px;

@@ -34,13 +34,89 @@ const roomSteps = [
   ["lex4", "Rooms", "Select the Imperial Suite and breakfast together, then apply both choices."],
   ["lex5", "Review", "Dates, room and guest count can each be edited before confirming the ₱3,400 total."],
 ];
+const studyScreens = [
+  {
+    key: "studyWelcome",
+    label: "Sign in",
+    title: "Start the day.",
+    note: "Tap Sign In on the phone to open the timetable. You can explore this preview without an account.",
+  },
+  {
+    key: "studySchedule",
+    label: "Schedule",
+    title: "Next stop, AS1.",
+    note: "The clock counts down to MATH 211 at 9 AM. Tap Task on the phone to see what’s due next.",
+  },
+  {
+    key: "studyTasks",
+    label: "Tasks",
+    title: "Due on Wednesday.",
+    note: "Activity 1 is due on December 16. The 0/0 on its card means there are no checkpoints yet.",
+  },
+  {
+    key: "studySteps",
+    label: "Checkpoints",
+    title: "Two steps to go.",
+    note: "The same assignment now has two checkpoints. Both are unchecked, so the counter reads 0/2.",
+  },
+  {
+    key: "studyJournal",
+    label: "Journal",
+    title: "Campus after dark.",
+    note: "A photo, a date and the opening lines help students find an entry without opening each one.",
+  },
+  {
+    key: "studySettings",
+    label: "Settings",
+    title: "App settings.",
+    note: "The app keeps reminders one tap away. Tap About the Developers on the phone to meet our team.",
+  },
+  {
+    key: "studyTeam",
+    label: "Team",
+    title: "Behind StudySync.",
+    note: "Trixie and I added our profiles and a short note about why we built the planner.",
+  },
+];
 const studyTasks = [
-  ["Prepare a design critique", ["Collect three screens", "Annotate the main flow", "Write two questions"]],
+  ["Activity 1 · MATH 233", ["Solve the problem set", "Check the answers"]],
   [
     "Submit a team report",
     ["Confirm the outline", "Write my section", "Review with the team", "Upload the report"],
   ],
 ];
+function studyTour() {
+  return `<div class="study-tour">
+    <div class="study-copy">
+      <div class="study-brand">
+        <span class="study-logo">${asset("studyWelcome", "StudySync cap and arrows", "", false)}</span>
+        <small>Android <span class="study-count"></span></small>
+      </div>
+      <div aria-live="polite"><h3></h3><p class="caption"></p></div>
+      ${tabs(
+        studyScreens.map((s) => s.label),
+        "Explore StudySync screens",
+      )}
+    </div>
+    <div class="stage"></div>
+  </div>`;
+}
+// The tap areas follow the Android navigation in the original 1080 × 2340 captures.
+function studyNavigation(key, previous) {
+  const link = (target, area) =>
+    `<button type="button" class="study-tap ${area}" data-screen="${target}" aria-label="Preview ${studyScreens.find((s) => s.key === target).label}"></button>`;
+  if (!imageFiles[key]) return "";
+  switch (key) {
+    case "studyWelcome":
+      return link("studySchedule", "sign-in");
+    case "studySettings":
+      return link(previous, "back") + link("studyTeam", "about-team");
+    case "studyTeam":
+      return link("studySettings", "back");
+    default:
+      return `<div class="study-nav">${["studySchedule", "studyTasks", "studyJournal", "studySettings"].map((target) => link(target, "")).join("")}</div>`;
+  }
+}
 function stepper(steps, title, group) {
   return `<div class="stepper"><div class="step-copy"><small>${group}</small><h3>${title}</h3>${tabs(
     steps.map((s) => s[1]),
@@ -66,12 +142,11 @@ const examples = {
     () => `<div class="chat"><div>${asset("route1", "RoutaGo logo", "chat-brand")}<h3>Where to?</h3><p>Choose a sample route to explore the interaction.</p>
     ${tabs(["SM City → Colon", "Explore route 01K"], "Sample route")}<button class="reset" data-reset>Reset preview</button></div><div class="stage"></div></div>`,
   sharehub: sprintDemo,
-  studysync: () =>
-    `<div class="planner"><div>${asset("ss", "StudySync", "study-logo")}<h3>Break a task into checkpoints.</h3><p>Interactive example of the app’s task logic. Try completing a checklist.</p></div><div class="checkpoint">${tabs(["Critique", "Report"], "Sample task")}<div class="stage"></div></div></div>`,
+  studysync: studyTour,
 };
 const extras = {
   studysync: () =>
-    `<div class="study-screens">${screen("study1", "Task list")}${screen("study2", "Task checkpoints")}${screen("study3", "Daily schedule")}</div>`,
+    `<div class="planner"><div><small>Interactive example</small><h3>Break a task into checkpoints.</h3><p>StudySync supports up to ten checkpoints per assignment. Try checking off a step, then switch tasks to see how each list keeps its own count.</p></div><div class="checkpoint">${tabs(["Activity 1", "Report"], "Sample task")}<div class="stage"></div></div></div>`,
   readlr: () => `<section class="conference">
    <div><small>December 6, 2026 · Global Virtual Session</small><h3>Presenting Readlr at ICONRES 2026</h3><p>Our team received the <strong>Best AI-Assisted EdTech Innovation in Foundational Literacy</strong> award at the 5th International Conference for Researchers. I presented our study on how guided games and speech recognition can help first graders practice reading.</p><p><em>Readlr: Design and Formative Validation of a Gamified, Speech Recognition-Assisted Platform for Foundational Literacy</em></p></div>
    <div class="proof">
@@ -413,16 +488,38 @@ function initPreview(id) {
       initSprints(demo);
       break;
     case "studysync": {
+      let previous = "studySchedule";
+      const show = controls(
+        demo,
+        (i) => {
+          const { key, label, title, note } = studyScreens[i];
+          $(".study-count", demo).textContent = num(i) + " / " + num(studyScreens.length - 1);
+          $("h3", demo).textContent = title;
+          caption.textContent = note;
+          stage.innerHTML = screen(key, "StudySync " + label) + studyNavigation(key, previous);
+          if (!["studyTeam", "studySettings"].includes(key)) previous = key;
+        },
+        1,
+      );
+      stage.onclick = (event) => {
+        const tap = event.target.closest("[data-screen]");
+        if (!tap) return;
+        const index = studyScreens.findIndex((s) => s.key === tap.dataset.screen);
+        show(index);
+        if (!event.detail) $('[data-index="' + index + '"]', demo).focus({ preventScroll: true });
+      };
       const states = studyTasks.map(() => new Set());
-      controls(demo, (i) => {
+      const checkpoint = $(".checkpoint", detail);
+      const checklist = $(".stage", checkpoint);
+      controls(checkpoint, (i) => {
         const [title, steps] = studyTasks[i],
           done = states[i];
-        stage.innerHTML = `<h3>${title}</h3><div class="progress-row"><progress max="${steps.length}"></progress><output></output></div>${steps.map((step, j) => `<label><input type="checkbox" ${done.has(j) ? "checked" : ""}> ${step}</label>`).join("")}`;
+        checklist.innerHTML = `<h3>${title}</h3><div class="progress-row"><progress aria-label="Completed checkpoints" max="${steps.length}"></progress><output></output></div>${steps.map((step, j) => `<label><input type="checkbox" ${done.has(j) ? "checked" : ""}> ${step}</label>`).join("")}`;
         const update = () => {
-          $("progress", stage).value = done.size;
-          $("output", stage).textContent = done.size + " / " + steps.length + " complete";
+          $("progress", checklist).value = done.size;
+          $("output", checklist).textContent = done.size + " / " + steps.length + " complete";
         };
-        $$("input", stage).forEach(
+        $$("input", checklist).forEach(
           (box, j) =>
             (box.onchange = () => {
               if (box.checked) done.add(j);

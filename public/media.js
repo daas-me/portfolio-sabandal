@@ -38,5 +38,12 @@ const projectMedia = {
   "route4": "media/routago/03-route-finder.png",
   "route1": "media/routago/04-logo.png",
   "standup": "media/sharehub/01-standup.png",
-  "shareAccess": "media/sharehub/02-sign-in.png"
+  "shareAccess": "media/sharehub/02-sign-in.png",
+  "studyWelcome": "media/studysync/01-welcome.jpeg",
+  "studySchedule": "media/studysync/02-schedule.jpeg",
+  "studyTasks": "media/studysync/03-tasks.jpeg",
+  "studySteps": "media/studysync/04-checkpoints.jpeg",
+  "studyJournal": "media/studysync/05-journal.jpeg",
+  "studySettings": "media/studysync/06-settings.jpeg",
+  "studyTeam": "media/studysync/07-team.jpeg"
 };

@@ -1144,9 +1144,19 @@ nav .current {
   --base: #031113;
   --glow: #0a5056;
 }
+.studysync .mobile {
+  height: 95%;
+  aspect-ratio: 0.477;
+  border-radius: 11% / 5.2%;
+}
+.studysync .mobile:before {
+  display: none;
+}
+.studysync .rear {
+  transform: translate3d(47%, -3%, -50px) rotateZ(10deg) rotateY(calc(-12deg + 42deg * var(--in)));
+}
 .studysync .front {
-  height: 108%;
-  transform: rotateZ(12deg) rotateY(calc(-24deg + 45deg * var(--in)));
+  transform: translateX(-40%) rotateZ(-7deg) rotateY(calc(12deg - 48deg * var(--in)));
 }
 #about,
 #experience {
