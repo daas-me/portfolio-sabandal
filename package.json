@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Design and front-end portfolio for Dwight Angelo Sabandal",
   "scripts": {
+    "icons": "node icons.cjs",
     "test": "node tests/smoke.cjs",
     "start": "sirv public --dev --host 127.0.0.1 --port 4173",
     "prestart": "node media.cjs",

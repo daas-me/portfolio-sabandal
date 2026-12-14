@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2=".84" y2="1">
+      <stop stop-color="#233081"/>
+      <stop offset=".36" stop-color="#0b102c"/>
+      <stop offset=".66" stop-color="#050712"/>
+      <stop offset="1" stop-color="#181451"/>
+    </linearGradient>
+    <radialGradient id="blue" cx=".12" cy=".2" r=".79">
+      <stop stop-color="#4c84ff"/>
+      <stop offset=".38" stop-color="#253ed8"/>
+      <stop offset=".72" stop-color="#12195b"/>
+      <stop offset="1" stop-color="#080d25"/>
+    </radialGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="14" y1="397" x2="583" y2="-28">
+      <stop stop-color="#141838"/>
+      <stop offset=".17" stop-color="#437aff"/>
+      <stop offset=".32" stop-color="#b5faff"/>
+      <stop offset=".52" stop-color="#545bf6"/>
+      <stop offset=".77" stop-color="#251c6c"/>
+      <stop offset="1" stop-color="#15162e"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="1" x2=".29" y2=".3">
+      <stop stop-color="#1034bc"/>
+      <stop offset=".43" stop-color="#4984ff"/>
+      <stop offset=".56" stop-color="#89e7ff"/>
+      <stop offset=".68" stop-color="#4f6cff"/>
+      <stop offset="1" stop-color="#201091" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="violet" cx=".92" cy=".92" r=".84">
+      <stop stop-color="#8753f5"/>
+      <stop offset=".38" stop-color="#3023be"/>
+      <stop offset=".76" stop-color="#161650"/>
+      <stop offset="1" stop-color="#0b0c27"/>
+    </radialGradient>
+    <linearGradient id="prism" gradientUnits="userSpaceOnUse" x1="450" y1="1024" x2="1060" y2="658">
+      <stop stop-color="#2a1c76"/>
+      <stop offset=".26" stop-color="#645aff"/>
+      <stop offset=".48" stop-color="#9b7aff"/>
+      <stop offset=".69" stop-color="#e9daff"/>
+      <stop offset=".81" stop-color="#577dff"/>
+      <stop offset="1" stop-color="#282c89"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#night)" d="M0 0h1024v1024H0z"/>
+  <path fill="url(#blue)" d="M0 0h650C496 237 155 115 0 475Z"/>
+  <path fill="url(#light)" d="M0 0h650C496 237 155 115 0 475Z"/>
+  <path fill="url(#edge)" d="M0 475C155 115 496 237 650 0H627C483 230 138 99 0 432Z"/>
+  <path fill="#8ccfff" opacity=".35" d="M0 322C147 91 412 172 549 0H536C402 167 135 93 0 322Z"/>
+  <path fill="url(#violet)" d="M1024 549C878 909 523 790 374 1024H1024Z"/>
+  <path fill="url(#prism)" d="M1024 549C878 909 523 790 374 1024H396C532 806 910 914 1024 591Z"/>
+  <path fill="url(#prism)" opacity=".44" d="M1024 627C900 949 589 782 429 1024H502C619 817 916 938 1024 627Z"/>
+</svg>

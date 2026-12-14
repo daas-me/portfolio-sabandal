@@ -11,6 +11,12 @@ npm start
 
 Open [the local portfolio](http://127.0.0.1:4173/). Press Ctrl+C in the terminal to stop it. On a fresh copy of the source, run `npm ci` once before starting.
 
+## DS logo and Home Screen icon
+
+The header uses [the transparent DS logo](public/icon.svg). Run `npm run icons` after changing the logo or [the blue glass background](brand/glass.svg). This rebuilds the browser and Home Screen PNGs in `public` and exports the standalone artwork as SVG and PNG files in `tmp/ds-kit`. The generated icons are included in the site, so deployment needs no extra build step.
+
+The [web app manifest](public/manifest.webmanifest) opens the portfolio home in standalone mode. After deployment, open the site in Safari on your iPhone, choose **Share** and **Add to Home Screen**, turn on **Open as Web App** if shown, then tap **Add**. See [Apple’s iPhone guide](https://support.apple.com/guide/iphone/iphea86e5236/ios). The suggested name is **DS Portfolio**. The app needs an internet connection.
+
 ## Add project screens
 
 Open the [asset checklist](Asset-checklist.html) in your browser to track all 47 assets. Choose **Opening screens** to fill all 15 device screens first, or **Videos** for the four videos. The checklist stays in the source folder and reads `asset-plan.js` and `public/media.js` locally.
