@@ -3,10 +3,37 @@ const assert = require("node:assert/strict");
 const http = require("node:http");
 const path = require("node:path");
 const { readFile } = require("node:fs/promises");
+const sharp = require("sharp");
 const sirv = require("sirv");
 const { once } = require("node:events");
 const issues = [];
 const server = http.createServer(sirv(path.resolve(__dirname, "../public"), { dev: true }));
+async function checkAppIcons(page) {
+  const manifestUrl = await page.locator('link[rel="manifest"]').evaluate((link) => link.href);
+  const response = await page.request.get(manifestUrl);
+  assert(response.ok());
+  const manifest = await response.json();
+  assert.equal(manifest.display, "standalone");
+  assert.equal(new URL(manifest.start_url, manifestUrl).href, page.url());
+  assert.equal(
+    await page.getAttribute('meta[name="apple-mobile-web-app-title"]', "content"),
+    manifest.short_name,
+  );
+  const touch = await page.locator('link[rel="apple-touch-icon"]').evaluate((link) => link.href);
+  const favicon = await page.locator('link[rel="icon"]').evaluate((link) => link.href);
+  for (const icon of [
+    { src: touch, sizes: "180x180" },
+    { src: favicon, sizes: "32x32" },
+    ...manifest.icons,
+  ]) {
+    const file = await page.request.get(new URL(icon.src, manifestUrl).href);
+    assert(file.ok(), icon.src);
+    const info = await sharp(await file.body()).metadata();
+    assert.equal(info.format, "png");
+    assert.equal(`${info.width}x${info.height}`, icon.sizes);
+    assert.equal(info.hasAlpha, false);
+  }
+}
 async function check(browser, width) {
   const page = await browser.newPage({
     viewport: { width, height: 900 },
@@ -19,6 +46,7 @@ async function check(browser, width) {
   });
   const root = "http://127.0.0.1:" + server.address().port + "/";
   await page.goto(root);
+  if (width === 390) await checkAppIcons(page);
   await page.evaluate(() => document.fonts.ready);
   await page.addScriptTag({ path: require.resolve("axe-core/axe.min.js") });
   const audit = async (label) => {
