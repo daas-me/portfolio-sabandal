@@ -140,7 +140,7 @@ const examples = {
     `<div class="directory"><div class="stage"></div><div class="registry-bar"><button data-move="-1" aria-label="Previous screen">${icon("right")}</button><p class="caption" aria-live="polite"></p><button data-move="1" aria-label="Next screen">${icon("right")}</button></div></div>`,
   routago:
     () => `<div class="chat"><div>${asset("route1", "RoutaGo logo", "chat-brand")}<h3>Where to?</h3><p>Choose a sample route to explore the interaction.</p>
-    ${tabs(["SM City → Colon", "Explore route 01K"], "Sample route")}<button class="reset" data-reset>Reset preview</button></div><div class="stage"></div></div>`,
+    ${tabs(["SM City to Colon", "Explore route 01K"], "Sample route")}<button class="reset" data-reset>Reset preview</button></div><div class="stage"></div></div>`,
   sharehub: sprintDemo,
   studysync: studyTour,
 };
